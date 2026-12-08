@@ -1,0 +1,5 @@
+package	version
+R	4.6.1
+lme4	2.0-6
+lmerTest	3.2-1
+emmeans	2.0.4

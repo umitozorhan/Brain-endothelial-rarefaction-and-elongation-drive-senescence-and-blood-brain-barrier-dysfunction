@@ -1,0 +1,4 @@
+package	version
+python	3.8
+tensorflow	2.12
+# DeepScence and dca versions: run "conda list -n deepscence" on the cluster and replace this file.

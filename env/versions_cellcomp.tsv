@@ -1,0 +1,5 @@
+package	version
+speckle	1.10.0
+limma	3.66.0
+# R 4.5 (conda-forge r-base=4.5), built by composition_ec/setup_cellcomp_env.sh. Versions above confirmed on the cluster (25 Nov 2026).
+# Full list: Rscript -e 'ip <- installed.packages()[, c("Package","Version")]; write.table(ip, "env/versions_cellcomp.tsv", sep = "\t", row.names = FALSE, quote = FALSE)'

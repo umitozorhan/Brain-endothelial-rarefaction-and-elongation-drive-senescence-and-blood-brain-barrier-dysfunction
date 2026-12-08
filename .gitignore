@@ -1,0 +1,8 @@
+fonts/
+*.ttf
+*.TTF
+data/
+results/
+run_all_*.out
+.Rhistory
+.RData
