@@ -6,3 +6,4 @@ results/
 run_all_*.out
 .Rhistory
 .RData
+Rplots.pdf

@@ -51,8 +51,9 @@ p <- ggplot(df_plot, aes(Gene, Expression, fill = CellType_Group)) +
                position = position_dodge(width = dodge), width = dodge * .75, alpha = .65) +
   stat_summary(data = df_mouse, aes(y = Mean_Exp), fun.data = "mean_se", geom = "errorbar", color = "black",
                position = position_dodge(width = dodge), width = .25, linewidth = .4) +
-  geom_point(data = df_mouse, aes(y = Mean_Exp, group = CellType_Group), shape = 21, size = 1.8,
-             color = "black", fill = "white",
+  # linetype only names the dodge groups (needed by position_jitterdodge in ggplot2 < 4); points have no line
+  geom_point(data = df_mouse, aes(y = Mean_Exp, group = CellType_Group, linetype = CellType_Group), shape = 21,
+             size = 1.8, color = "black", fill = "white", show.legend = FALSE,
              position = position_jitterdodge(jitter.width = .08, dodge.width = dodge)) +
   # Star lines 0.2 mm thick, placed 0.95 below the highest cell so the legend does not cross them
   geom_segment(data = lab, aes(x = x_mid - off, xend = x_mid + off, y = y_line - .95, yend = y_line - .95),

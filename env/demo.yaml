@@ -1,0 +1,27 @@
+# Conda environment for the demo (demo/run_demo.sh): one environment with Seurat, DESeq2 and speckle.
+# Install: conda env create -f env/demo.yaml   (or mamba / micromamba)
+name: nemo-demo
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base=4.3
+  - r-seurat=5
+  - r-seuratobject=5
+  - bioconductor-deseq2
+  - bioconductor-limma
+  - bioconductor-speckle
+  - r-dplyr
+  - r-tidyr
+  - r-tibble
+  - r-readr
+  - r-ggplot2
+  - r-scales
+  - r-cowplot
+  - r-patchwork
+  - r-rcolorbrewer
+  - r-ggrepel
+  - r-ggpubr
+  - r-ggbeeswarm
+  - r-svglite
+  - r-matrix
