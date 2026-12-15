@@ -120,7 +120,9 @@ NEMO_DATA=/path/to/data NEMO_RESULTS=/path/to/output Rscript scripts/fig5.R
 
 ## 5. Reproduction of the manuscript results
 
-**Data.** The two Seurat objects are deposited at Mendeley Data (DOI to be added on publication):
+**Data.** The two Seurat objects are deposited at Mendeley Data: Özorhan, Ü. (2026). Brain endothelial rarefaction
+and elongation drive senescence and blood–brain barrier dysfunction. Mendeley Data, V1.
+[doi:10.17632/mpzfsbzjjy.1](https://doi.org/10.17632/mpzfsbzjjy.1)
 - `Nemo-integrate-seurat-subset-relabel-downsample-020626.rds` (all brain cells)
 - `ECsubc-integrate-seurat-020626.rds` (endothelial-cell subclusters)
 
