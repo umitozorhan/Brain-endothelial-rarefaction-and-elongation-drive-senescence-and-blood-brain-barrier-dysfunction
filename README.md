@@ -5,7 +5,8 @@ The code starts from the final annotated Seurat objects and produces every scRNA
 its source data.
 
 Preprocessing, from raw reads to the first integrated object, was run with a collaborator's pipeline, which is not
-part of this repository. Its parameters are described in the Methods.
+part of this repository. Its parameters are described in the Methods. The custom Cell Ranger reference
+(mm10 with a CreERT2 contig) can be rebuilt from `reference/CreERT2/`.
 
 Contents:
 - `R/`: shared functions (plot settings, gene sets and scores, pseudobulk DESeq2, propeller composition tests,
@@ -13,6 +14,7 @@ Contents:
 - `scripts/`: one script per figure (see `docs/PANELS.md` for the panel index)
 - `demo/`: simulated demo data and a demo run
 - `env/`: conda environment files and package versions
+- `reference/CreERT2/`: FASTA, GTF entry and mkref script of the CreERT2 contig added to the Cell Ranger reference
 - `run_all.sh`: runs all figure scripts on the real data
 
 ## 1. System requirements

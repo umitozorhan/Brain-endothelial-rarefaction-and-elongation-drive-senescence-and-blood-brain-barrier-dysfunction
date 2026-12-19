@@ -1,0 +1,4 @@
+CreERT2	HelgeMF	exon	1	2158	.	+	.	gene_id "CreERT2"; transcript_id "CreERT2"; gene_name "CreERT2"; gene_biotype "protein_coding";
+CreERT2	HelgeMF	start_codon	22	24	.	+	.	gene_id "CreERT2"; transcript_id "CreERT2"; gene_name "CreERT2"; gene_biotype "protein_coding";
+CreERT2	HelgeMF	CDS	22	2007	.	+	.	gene_id "CreERT2"; transcript_id "CreERT2"; gene_name "CreERT2"; gene_biotype "protein_coding";
+CreERT2	HelgeMF	stop_codon	2008	2010	.	+	.	gene_id "CreERT2"; transcript_id "CreERT2"; gene_name "CreERT2"; gene_biotype "protein_coding";
